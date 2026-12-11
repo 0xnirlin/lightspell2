@@ -1,0 +1,143 @@
+{
+  "repo": "lightspell2",
+  "generated": "2026-12-12T00:24:40",
+  "version": "b09f2b95c7",
+  "count": 8,
+  "total_mb": 126.44,
+  "pages": [
+    {
+      "repo": "lightspell2",
+      "url": "https://0xnirlin.github.io/lightspell2/",
+      "label": "LightSpell 2 (New Drops)",
+      "count": 8
+    },
+    {
+      "repo": "lightspell1",
+      "url": "https://0xnirlin.github.io/lightspell1/",
+      "label": "LightSpell 1 (R01\u2013R40)",
+      "count": 40
+    }
+  ],
+  "reels": [
+    {
+      "id": "C02_TUTORIAL",
+      "title": "Tutorial \u2014 $30 Projector Kitchen Corner Nutcracker Vault",
+      "experiment_arm": "tutorial_editorial",
+      "iphone_cheap_projector": true,
+      "duration": 14.6,
+      "size_mb": 14.1,
+      "filename": "C02_Tutorial_Clockwork_Nutcracker_1080p.mp4",
+      "video_url": "media/C02_Tutorial_Clockwork_Nutcracker_1080p.mp4",
+      "thumb_url": "thumbs/C02_TUTORIAL.jpg",
+      "hook_idea": "How to do this for Christmas on your kitchen wall ($30 projector)",
+      "caption": "Grabbed a $30 mini projector off Amazon, plugged my iPad in, and turned a plain cardboard corner on my kitchen counter into a 3-story Christmas nutcracker vault. Took maybe three minutes to drag the 4 corners onto the edges and hit play.\n\nNo video editing or fancy gear needed, just a cheap projector and a phone or iPad. Comment CHRISTMAS and I'll DM you the app link plus the quick HDMI and AirPlay setup guide.\n\nWhich wall in your house are you trying this on?\n\n#christmasdecor #projectionmapping #christmasdiy #holidaydecor #miniprojector #christmaslights #diyholiday #kitchenchristmas",
+      "dm": "hey here's LightSpell (iPhone & iPad): https://apps.apple.com/app/id6842616167\n\n$30 projector setup guide: https://lightspell.app/guides/connect-iphone-ipad-to-projector\n\nwhich wall are you trying it on?",
+      "song_idea": "Trending Christmas instrumental (IG native audio)"
+    },
+    {
+      "id": "C01",
+      "title": "90\u00b0 Corner Crystal Christmas Tree & Express (Unfrozen Live)",
+      "experiment_arm": "crazy_boundary_clean",
+      "iphone_cheap_projector": true,
+      "duration": 17.1,
+      "size_mb": 11.64,
+      "filename": "C01_90deg_Corner_Crystal_Christmas_Tree_Express.mp4",
+      "video_url": "media/C01_90deg_Corner_Crystal_Christmas_Tree_Express.mp4",
+      "thumb_url": "thumbs/C01.jpg",
+      "hook_idea": "2.5s crystal tree corner payoff -> real LightSpell drag -> 8s payoff",
+      "caption": "Turned a blank 90-degree room corner into a crystal Christmas tree with an orbiting express train using a mini projector and my iPad. Four corner pins and hit play. Comment CHRISTMAS for the app link\n\n#christmasdecor #projectionmapping #diychristmas #miniprojector #holidaydecor",
+      "dm": "Here's LightSpell for iPhone & iPad: https://apps.apple.com/app/id6842616167\n\nSetup guide (HDMI / AirPlay / TranScreen): https://lightspell.app/guides/connect-iphone-ipad-to-projector",
+      "song_idea": "Trending Christmas instrumental (silent master)"
+    },
+    {
+      "id": "C02",
+      "title": "90\u00b0 Cardboard Pillar Clockwork Nutcracker Vault (Clean No-Text)",
+      "experiment_arm": "crazy_boundary_clean",
+      "iphone_cheap_projector": true,
+      "duration": 17.5,
+      "size_mb": 13.98,
+      "filename": "C02_90deg_Cardboard_Pillar_Clockwork_Nutcracker_Vault.mp4",
+      "video_url": "media/C02_90deg_Cardboard_Pillar_Clockwork_Nutcracker_Vault.mp4",
+      "thumb_url": "thumbs/C02.jpg",
+      "hook_idea": "Clean no-text version \u2014 add IG native hook on top",
+      "caption": "Built a 3-story clockwork nutcracker vault on a cardboard corner in three minutes with a cheap projector and an iPad. Comment CHRISTMAS and I'll send the mapping app\n\n#christmasdecor #projectionmapping #christmasdiy #holidaylights #miniprojector",
+      "dm": "Here's LightSpell for iPhone & iPad: https://apps.apple.com/app/id6842616167\n\nSetup guide: https://lightspell.app/guides/connect-iphone-ipad-to-projector",
+      "song_idea": "Trending Christmas instrumental (silent master)"
+    },
+    {
+      "id": "C03",
+      "title": "Kitchen Backsplash Polar Express Alpine Tunnel",
+      "experiment_arm": "crazy_boundary_clean",
+      "iphone_cheap_projector": true,
+      "duration": 14.1,
+      "size_mb": 11.08,
+      "filename": "C03_Kitchen_Backsplash_Polar_Express_Alpine_Tunnel.mp4",
+      "video_url": "media/C03_Kitchen_Backsplash_Polar_Express_Alpine_Tunnel.mp4",
+      "thumb_url": "thumbs/C03.jpg",
+      "hook_idea": "Kitchen wall opens into a snowy Polar Express mountain tunnel",
+      "caption": "Mapped a snowy alpine train tunnel right onto the kitchen backsplash with a $30 projector. Zero spill outside the tile edge. Comment CHRISTMAS for the app\n\n#christmasdecor #projectionmapping #kitchenchristmas #holidaydecor #miniprojector",
+      "dm": "Here's LightSpell for iPhone & iPad: https://apps.apple.com/app/id6842616167\n\nProjector guide: https://lightspell.app/guides/connect-iphone-ipad-to-projector",
+      "song_idea": "Trending Christmas instrumental (silent master)"
+    },
+    {
+      "id": "C04",
+      "title": "Kitchen Backsplash Cathedral Hearth & Snowy Owl",
+      "experiment_arm": "crazy_boundary_clean",
+      "iphone_cheap_projector": true,
+      "duration": 15.6,
+      "size_mb": 12.78,
+      "filename": "C04_Kitchen_Backsplash_Cathedral_Hearth_Snowy_Owl.mp4",
+      "video_url": "media/C04_Kitchen_Backsplash_Cathedral_Hearth_Snowy_Owl.mp4",
+      "thumb_url": "thumbs/C04.jpg",
+      "hook_idea": "Glowing cathedral fireplace + snowy owl mapped straight to kitchen wall",
+      "caption": "Turned a flat kitchen wall into a glowing fireplace and snowy owl portal in two minutes on iPad. Comment CHRISTMAS and I'll DM the app link\n\n#christmasdecor #projectionmapping #cozychristmas #holidaydecor #miniprojector",
+      "dm": "Here's LightSpell for iPhone & iPad: https://apps.apple.com/app/id6842616167\n\nProjector guide: https://lightspell.app/guides/connect-iphone-ipad-to-projector",
+      "song_idea": "Trending Christmas instrumental (silent master)"
+    },
+    {
+      "id": "C05",
+      "title": "Lights-On Proof Twin Portals Gingerbread Clocktower",
+      "experiment_arm": "crazy_boundary_clean",
+      "iphone_cheap_projector": true,
+      "duration": 16.5,
+      "size_mb": 12.06,
+      "filename": "C05_Lights_On_Proof_Twin_Portals_Gingerbread_Clocktower.mp4",
+      "video_url": "media/C05_Lights_On_Proof_Twin_Portals_Gingerbread_Clocktower.mp4",
+      "thumb_url": "thumbs/C05.jpg",
+      "hook_idea": "Twin mapped Christmas portals with real room proof",
+      "caption": "Two separate mapped Christmas portals running off one cheap projector on iPad. Drag four corners per portal and hit play. Comment CHRISTMAS for the app link\n\n#christmasdecor #projectionmapping #diychristmas #holidaydecor #miniprojector",
+      "dm": "Here's LightSpell for iPhone & iPad: https://apps.apple.com/app/id6842616167\n\nProjector guide: https://lightspell.app/guides/connect-iphone-ipad-to-projector",
+      "song_idea": "Trending Christmas instrumental (silent master)"
+    },
+    {
+      "id": "XMAS30_IG",
+      "title": "Christmas 30s Real Mapping Master (Instagram Anti-Duplicate)",
+      "experiment_arm": "voiced_christmas_30s",
+      "iphone_cheap_projector": true,
+      "duration": 29.6,
+      "size_mb": 26.58,
+      "filename": "LightSpell_Christmas_30s_IG_Reels.mp4",
+      "video_url": "media/LightSpell_Christmas_30s_IG_Reels.mp4",
+      "thumb_url": "thumbs/XMAS30_IG.jpg",
+      "hook_idea": "Warm holiday voiced 30s reel (anti-duplicate master for IG)",
+      "caption": "=== INSTAGRAM CAPTION ===\nHooked a $30 mini projector up to my iPad and wrapped a 3D Christmas scene straight around a blank corner wall. Dragging the four corners into place took maybe four minutes.\n\nThe app is LightSpell on iPhone and iPad, with built-in holiday animations and a 7-day free trial. Comment Christmas and I'll DM you the app link plus the HDMI and AirPlay setup guide.\n\nWhere in your place would you aim this?\n\n#christmasdecor #projectionmapping #holidaydiy #christmaslights #diychristmas\n\n=== COMMENT KEYWORD ===\nChristmas\n\n=== AUTO-DM REPLY ===\nhey here's the LightSpell link for iPhone and iPad (7-day free trial): https://apps.apple.com/app/id6842616167\n\nplus the HDMI / AirPlay guide for a $30 projector: https://lightspell.app/guides/connect-iphone-ipad-to-projector\n\nwhere are u trying it?",
+      "dm": "Here's LightSpell for iPhone & iPad: https://apps.apple.com/app/id6842616167",
+      "song_idea": "Built-in acoustic bells + chill male VO"
+    },
+    {
+      "id": "XMAS30_YT",
+      "title": "Christmas 30s Real Mapping Master (YouTube Shorts Anti-Duplicate)",
+      "experiment_arm": "voiced_christmas_30s",
+      "iphone_cheap_projector": true,
+      "duration": 29.1,
+      "size_mb": 24.23,
+      "filename": "LightSpell_Christmas_30s_YT_Shorts.mp4",
+      "video_url": "media/LightSpell_Christmas_30s_YT_Shorts.mp4",
+      "thumb_url": "thumbs/XMAS30_YT.jpg",
+      "hook_idea": "Cool winter voiced 30s reel (anti-duplicate master for YT Shorts)",
+      "caption": "=== YOUTUBE SHORTS TITLE ===\nDIY 3D Christmas Wall With an iPhone + $30 Projector\n\n=== YOUTUBE SHORTS DESCRIPTION ===\nTurned a plain corner wall into a 3D Christmas display with a $30 projector and an iPad. Pull the four corners onto the wall in LightSpell and the animation folds right around the edge.\n\nWorks on iPhone and iPad with a 7-day free trial and built-in Christmas scenes. Comment Christmas below or grab the app and setup guide in the pinned comment.\n\n#shorts #christmasdecor #projectionmapping\n\n=== PINNED COMMENT ===\nComment Christmas if you want the quick walkthrough, or grab both links right here.\n\nLightSpell on iPhone and iPad (7-day free trial): https://apps.apple.com/app/id6842616167\n$30 projector HDMI and AirPlay setup guide: https://lightspell.app/guides/connect-iphone-ipad-to-projector",
+      "dm": "Here's LightSpell for iPhone & iPad: https://apps.apple.com/app/id6842616167",
+      "song_idea": "Built-in lo-fi Rhodes + chill female VO"
+    }
+  ]
+}
